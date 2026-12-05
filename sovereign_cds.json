@@ -1,9 +1,9 @@
 {
-  "fetched_utc": "2026-12-04T10:56:30.182630+00:00",
+  "fetched_utc": "2026-12-05T03:22:23.214385+00:00",
   "source": "https://www.worldgovernmentbonds.com",
   "count": 30,
-  "fresh": 30,
-  "carried": 0,
+  "fresh": 29,
+  "carried": 1,
   "data": [
     {
       "country": "Switzerland",
@@ -20,10 +20,10 @@
       "iso": "SE",
       "rating": "AAA",
       "cds5y": 9.51,
-      "var1m": "-3.55%",
-      "var6m": "+23.99%",
+      "var1m": "-5.18%",
+      "var6m": "+26.80%",
       "pd": "0.16%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "Denmark",
@@ -40,10 +40,10 @@
       "iso": "DE",
       "rating": "AAA",
       "cds5y": 12.81,
-      "var1m": "+3.47%",
-      "var6m": "+53.41%",
+      "var1m": "+2.97%",
+      "var6m": "+54.34%",
       "pd": "0.21%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "Netherlands",
@@ -60,40 +60,40 @@
       "iso": "FI",
       "rating": "AA+",
       "cds5y": 15.35,
-      "var1m": "+3.16%",
-      "var6m": "+30.97%",
+      "var1m": "-1.35%",
+      "var6m": "+31.99%",
       "pd": "0.26%",
-      "date": "3 Dec"
+      "date": "4 Dec"
     },
     {
       "country": "Australia",
       "iso": "AU",
       "rating": "AAA",
-      "cds5y": 16.41,
-      "var1m": "+1.42%",
-      "var6m": "+15.00%",
+      "cds5y": 16.48,
+      "var1m": "+1.98%",
+      "var6m": "+14.84%",
       "pd": "0.27%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "Ireland",
       "iso": "IE",
       "rating": "AA+",
-      "cds5y": 16.84,
-      "var1m": "-3.11%",
-      "var6m": "+17.27%",
+      "cds5y": 16.75,
+      "var1m": "-3.01%",
+      "var6m": "+16.72%",
       "pd": "0.28%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "Austria",
       "iso": "AT",
       "rating": "AA+",
-      "cds5y": 18.29,
-      "var1m": "+2.24%",
-      "var6m": "+65.07%",
+      "cds5y": 18.12,
+      "var1m": "+2.55%",
+      "var6m": "+61.79%",
       "pd": "0.30%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "South Korea",
@@ -109,11 +109,11 @@
       "country": "Portugal",
       "iso": "PT",
       "rating": "A+",
-      "cds5y": 23.34,
-      "var1m": "-5.85%",
-      "var6m": "+56.96%",
-      "pd": "0.39%",
-      "date": "3 Dec"
+      "cds5y": 22.76,
+      "var1m": "-8.00%",
+      "var6m": "+52.44%",
+      "pd": "0.38%",
+      "date": "4 Dec"
     },
     {
       "country": "United Kingdom",
@@ -139,31 +139,31 @@
       "country": "Japan",
       "iso": "JP",
       "rating": "A+",
-      "cds5y": 29.2,
-      "var1m": "-2.50%",
-      "var6m": "+7.83%",
+      "cds5y": 29.62,
+      "var1m": "-0.24%",
+      "var6m": "+7.79%",
       "pd": "0.49%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "United States",
       "iso": "US",
       "rating": "AA+",
-      "cds5y": 33.04,
-      "var1m": "-5.22%",
-      "var6m": "-13.51%",
+      "cds5y": 33.03,
+      "var1m": "-5.33%",
+      "var6m": "-13.62%",
       "pd": "0.55%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     },
     {
       "country": "China",
       "iso": "CN",
       "rating": "A+",
       "cds5y": 33.59,
-      "var1m": "-8.40%",
-      "var6m": "-16.30%",
+      "var1m": "-7.95%",
+      "var6m": "-15.54%",
       "pd": "0.56%",
-      "date": "3 Dec"
+      "date": "4 Dec"
     },
     {
       "country": "Canada",
@@ -189,9 +189,9 @@
       "country": "Greece",
       "iso": "GR",
       "rating": "BBB",
-      "cds5y": 48.38,
-      "var1m": "-2.54%",
-      "var6m": "+69.22%",
+      "cds5y": 48.65,
+      "var1m": "-1.99%",
+      "var6m": "+70.16%",
       "pd": "0.81%",
       "date": "4 Dec"
     },
@@ -199,30 +199,30 @@
       "country": "Italy",
       "iso": "IT",
       "rating": "BBB+",
-      "cds5y": 57.1,
-      "var1m": "-18.83%",
-      "var6m": "+98.61%",
-      "pd": "0.95%",
-      "date": "4 Dec"
+      "cds5y": 58.37,
+      "var1m": "-17.03%",
+      "var6m": "+99.90%",
+      "pd": "0.97%",
+      "date": "5 Dec"
     },
     {
       "country": "Israel",
       "iso": "IL",
       "rating": "A",
-      "cds5y": 61.39,
-      "var1m": "+3.06%",
-      "var6m": "+9.80%",
-      "pd": "1.02%",
+      "cds5y": 61.64,
+      "var1m": "+3.47%",
+      "var6m": "+10.25%",
+      "pd": "1.03%",
       "date": "4 Dec"
     },
     {
       "country": "France",
       "iso": "FR",
       "rating": "A+",
-      "cds5y": 76.58,
-      "var1m": "-19.59%",
-      "var6m": "+171.08%",
-      "pd": "1.28%",
+      "cds5y": 78.05,
+      "var1m": "-18.05%",
+      "var6m": "+176.28%",
+      "pd": "1.30%",
       "date": "4 Dec"
     },
     {
@@ -239,11 +239,11 @@
       "country": "Mexico",
       "iso": "MX",
       "rating": "BBB",
-      "cds5y": 96.01,
-      "var1m": "-0.18%",
-      "var6m": "+13.34%",
-      "pd": "1.60%",
-      "date": "4 Dec"
+      "cds5y": 97.01,
+      "var1m": "+2.47%",
+      "var6m": "+15.20%",
+      "pd": "1.62%",
+      "date": "5 Dec"
     },
     {
       "country": "Indonesia",
@@ -269,21 +269,21 @@
       "country": "South Africa",
       "iso": "ZA",
       "rating": "BB",
-      "cds5y": 143.97,
-      "var1m": "+16.69%",
-      "var6m": "+11.42%",
-      "pd": "2.40%",
+      "cds5y": 144.47,
+      "var1m": "+17.09%",
+      "var6m": "+11.81%",
+      "pd": "2.41%",
       "date": "4 Dec"
     },
     {
       "country": "Turkey",
       "iso": "TR",
       "rating": "BB-",
-      "cds5y": 280.34,
-      "var1m": "+9.21%",
-      "var6m": "+17.56%",
-      "pd": "4.67%",
-      "date": "4 Dec"
+      "cds5y": 288.31,
+      "var1m": "+12.09%",
+      "var6m": "+20.62%",
+      "pd": "4.81%",
+      "date": "5 Dec"
     },
     {
       "country": "Egypt",
@@ -303,7 +303,7 @@
       "var1m": "0.00%",
       "var6m": "0.00%",
       "pd": "100.00%",
-      "date": "4 Dec"
+      "date": "5 Dec"
     }
   ]
 }
