@@ -1,6 +1,6 @@
 {
-  "fetched_utc": "2026-12-09T15:12:09.517539+00:00",
-  "file_date": "2026-12-08",
+  "fetched_utc": "2026-12-10T17:04:08.761694+00:00",
+  "file_date": "2026-12-09",
   "source": "DTCC PPD (CFTC/Credits) vía S3",
   "lag_note": "EOD del DTCC, ~1 día hábil",
   "data": [
@@ -10,11 +10,11 @@
       "region": "Norteamérica",
       "grade": "Investment Grade",
       "kind": "spread",
-      "n": 296,
-      "lo": 59.36,
-      "hi": 60.34,
+      "n": 420,
+      "lo": 58.48,
+      "hi": 60.0,
       "maturity": "2031-12-20",
-      "value": 59.7
+      "value": 59.05
     },
     {
       "key": "MAIN",
@@ -22,11 +22,11 @@
       "region": "Europa",
       "grade": "Investment Grade",
       "kind": "spread",
-      "n": 191,
-      "lo": 58.68,
-      "hi": 60.11,
+      "n": 163,
+      "lo": 58.62,
+      "hi": 59.78,
       "maturity": "2031-12-20",
-      "value": 59.15
+      "value": 59.14
     },
     {
       "key": "XO",
@@ -34,11 +34,11 @@
       "region": "Europa",
       "grade": "Sub-IG (Crossover)",
       "kind": "spread",
-      "n": 162,
-      "lo": 291.77,
-      "hi": 298.0,
+      "n": 160,
+      "lo": 290.0,
+      "hi": 295.0,
       "maturity": "2031-12-20",
-      "value": 293.94
+      "value": 292.43
     },
     {
       "key": "HY",
@@ -46,12 +46,12 @@
       "region": "Norteamérica",
       "grade": "High Yield",
       "kind": "price",
-      "n": 338,
-      "lo": 105.01,
-      "hi": 105.28,
+      "n": 391,
+      "lo": 104.97,
+      "hi": 105.31,
       "maturity": "2031-12-20",
-      "value": 105.17,
-      "spread_derived": 369.4
+      "value": 105.21,
+      "spread_derived": 368.4
     }
   ]
 }
