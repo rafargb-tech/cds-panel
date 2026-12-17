@@ -1,5 +1,5 @@
 {
-  "fetched_utc": "2026-12-16T09:42:41.970724+00:00",
+  "fetched_utc": "2026-12-17T02:04:16.298680+00:00",
   "source": "https://www.worldgovernmentbonds.com",
   "count": 30,
   "fresh": 30,
@@ -99,11 +99,11 @@
       "country": "South Korea",
       "iso": "KR",
       "rating": "AA",
-      "cds5y": 22.71,
-      "var1m": "+5.43%",
-      "var6m": "-0.74%",
+      "cds5y": 22.56,
+      "var1m": "+3.01%",
+      "var6m": "+2.97%",
       "pd": "0.38%",
-      "date": "15 Dec"
+      "date": "16 Dec"
     },
     {
       "country": "Portugal",
@@ -119,11 +119,11 @@
       "country": "United Kingdom",
       "iso": "GB",
       "rating": "AA",
-      "cds5y": 24.12,
-      "var1m": "-4.32%",
-      "var6m": "+27.48%",
+      "cds5y": 24.13,
+      "var1m": "-4.28%",
+      "var6m": "+33.61%",
       "pd": "0.40%",
-      "date": "15 Dec"
+      "date": "16 Dec"
     },
     {
       "country": "Spain",
@@ -173,7 +173,7 @@
       "var1m": "0.00%",
       "var6m": "0.00%",
       "pd": "0.66%",
-      "date": "15 Dec"
+      "date": "16 Dec"
     },
     {
       "country": "Belgium",
@@ -189,10 +189,10 @@
       "country": "Greece",
       "iso": "GR",
       "rating": "BBB",
-      "cds5y": 48.67,
-      "var1m": "-1.97%",
-      "var6m": "+79.33%",
-      "pd": "0.81%",
+      "cds5y": 48.92,
+      "var1m": "-1.47%",
+      "var6m": "+80.25%",
+      "pd": "0.82%",
       "date": "16 Dec"
     },
     {
@@ -209,9 +209,9 @@
       "country": "Israel",
       "iso": "IL",
       "rating": "A",
-      "cds5y": 60.98,
-      "var1m": "+6.22%",
-      "var6m": "+22.94%",
+      "cds5y": 61.06,
+      "var1m": "+6.36%",
+      "var6m": "+23.10%",
       "pd": "1.02%",
       "date": "16 Dec"
     },
@@ -219,11 +219,11 @@
       "country": "France",
       "iso": "FR",
       "rating": "A+",
-      "cds5y": 75.79,
-      "var1m": "-12.51%",
-      "var6m": "+173.12%",
-      "pd": "1.26%",
-      "date": "15 Dec"
+      "cds5y": 76.55,
+      "var1m": "-13.75%",
+      "var6m": "+180.92%",
+      "pd": "1.28%",
+      "date": "16 Dec"
     },
     {
       "country": "India",
@@ -233,7 +233,7 @@
       "var1m": "0.00%",
       "var6m": "0.00%",
       "pd": "1.46%",
-      "date": "15 Dec"
+      "date": "16 Dec"
     },
     {
       "country": "Mexico",
@@ -259,11 +259,11 @@
       "country": "South Africa",
       "iso": "ZA",
       "rating": "BB",
-      "cds5y": 144.29,
-      "var1m": "+18.84%",
-      "var6m": "+14.17%",
+      "cds5y": 143.97,
+      "var1m": "+18.57%",
+      "var6m": "+17.49%",
       "pd": "2.40%",
-      "date": "15 Dec"
+      "date": "16 Dec"
     },
     {
       "country": "Brazil",
