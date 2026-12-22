@@ -1,31 +1,31 @@
 country,iso,rating,cds5y,var1m,var6m,pd,date
-Switzerland,CH,AAA,6.99,-9.92%,+3.40%,0.12%,18 Dec
-Sweden,SE,AAA,9.68,0.00%,+28.21%,0.16%,19 Dec
-Denmark,DK,AAA,10.09,+1.10%,+21.71%,0.17%,16 Dec
-Netherlands,NL,AAA,13.03,-2.18%,+66.62%,0.22%,19 Dec
-Germany,DE,AAA,13.14,+4.87%,+63.23%,0.22%,18 Dec
-Finland,FI,AA+,15.41,+0.59%,+35.41%,0.26%,19 Dec
-Australia,AU,AAA,16.37,+0.99%,+16.18%,0.27%,18 Dec
-Ireland,IE,AA+,16.81,-3.06%,+16.90%,0.28%,18 Dec
-Austria,AT,AA+,18.12,-1.31%,+64.73%,0.30%,18 Dec
-South Korea,KR,AA,22.53,+2.04%,+4.21%,0.38%,18 Dec
-Portugal,PT,A+,22.9,-5.80%,+57.93%,0.38%,18 Dec
-United Kingdom,GB,AA,24.05,-5.35%,+32.65%,0.40%,18 Dec
-Spain,ES,A+,27.3,-7.17%,+77.62%,0.46%,18 Dec
-Japan,JP,A+,30.37,+5.78%,+16.36%,0.51%,18 Dec
-United States,US,AA+,32.27,-8.53%,-15.55%,0.54%,18 Dec
-China,CN,A+,34.44,+1.12%,-10.41%,0.57%,19 Dec
-Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,18 Dec
-Belgium,BE,AA-,47.29,+3.77%,+173.04%,0.79%,19 Dec
-Greece,GR,BBB,49.09,-4.57%,+78.12%,0.82%,18 Dec
-Italy,IT,BBB+,58.59,-8.19%,+109.92%,0.98%,18 Dec
-Israel,IL,A,60.72,+5.16%,+20.43%,1.01%,18 Dec
-France,FR,A+,77.88,-14.13%,+180.65%,1.30%,18 Dec
-India,IN,BBB,87.67,0.00%,0.00%,1.46%,18 Dec
-Mexico,MX,BBB,100.82,+11.98%,+24.64%,1.68%,18 Dec
-Indonesia,ID,BBB,107.56,+7.11%,+24.38%,1.79%,19 Dec
-South Africa,ZA,BB,143.14,+11.98%,+16.47%,2.39%,18 Dec
-Brazil,BR,BB,146.27,-4.05%,+18.60%,2.44%,18 Dec
-Turkey,TR,BB-,293.19,+24.47%,+34.72%,4.89%,18 Dec
-Egypt,EG,B,357.33,+10.90%,+29.12%,5.96%,18 Dec
-Russia,RU,NR,13775.17,0.00%,0.00%,100.00%,18 Dec
+Switzerland,CH,AAA,6.98,-0.29%,+3.25%,0.12%,21 Dec
+Sweden,SE,AAA,9.73,+0.41%,+32.92%,0.16%,22 Dec
+Denmark,DK,AAA,9.9,-1.69%,+22.68%,0.17%,22 Dec
+Netherlands,NL,AAA,13.03,-3.41%,+66.62%,0.22%,21 Dec
+Germany,DE,AAA,13.08,+5.06%,+61.48%,0.22%,19 Dec
+Finland,FI,AA+,15.41,+1.65%,+35.41%,0.26%,21 Dec
+Australia,AU,AAA,16.44,+0.37%,+16.93%,0.27%,22 Dec
+Ireland,IE,AA+,16.87,-1.46%,+18.47%,0.28%,21 Dec
+Austria,AT,AA+,18.12,-0.93%,+66.09%,0.30%,22 Dec
+South Korea,KR,AA,22.57,+2.45%,+2.97%,0.38%,21 Dec
+Portugal,PT,A+,22.92,-6.07%,+58.07%,0.38%,20 Dec
+United Kingdom,GB,AA,24.0,-5.40%,+30.51%,0.40%,21 Dec
+Spain,ES,A+,27.26,-8.00%,+71.77%,0.45%,21 Dec
+Japan,JP,A+,30.11,+5.02%,+11.31%,0.50%,22 Dec
+United States,US,AA+,31.53,-10.68%,-17.50%,0.53%,22 Dec
+China,CN,A+,34.44,+0.26%,-10.01%,0.57%,22 Dec
+Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,21 Dec
+Belgium,BE,AA-,47.12,+2.04%,+171.74%,0.79%,22 Dec
+Greece,GR,BBB,49.15,-2.50%,+76.10%,0.82%,21 Dec
+Italy,IT,BBB+,58.12,-8.08%,+106.39%,0.97%,22 Dec
+Israel,IL,A,60.57,+0.83%,+14.43%,1.01%,21 Dec
+France,FR,A+,77.81,-13.76%,+183.05%,1.30%,21 Dec
+India,IN,BBB,87.67,0.00%,0.00%,1.46%,21 Dec
+Mexico,MX,BBB,98.33,-0.52%,+17.69%,1.64%,22 Dec
+Indonesia,ID,BBB,107.56,+4.35%,+24.38%,1.79%,21 Dec
+South Africa,ZA,BB,141.31,+5.06%,+13.31%,2.36%,21 Dec
+Brazil,BR,BB,142.29,-18.86%,+14.08%,2.37%,21 Dec
+Turkey,TR,BB-,283.34,+15.88%,+29.44%,4.72%,22 Dec
+Egypt,EG,B,342.23,-2.18%,+23.06%,5.70%,22 Dec
+Russia,RU,NR,13775.17,0.00%,0.00%,100.00%,22 Dec
