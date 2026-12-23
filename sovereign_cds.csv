@@ -1,31 +1,31 @@
 country,iso,rating,cds5y,var1m,var6m,pd,date
-Switzerland,CH,AAA,6.98,-0.29%,+3.25%,0.12%,21 Dec
-Sweden,SE,AAA,9.73,+0.41%,+32.92%,0.16%,22 Dec
+Switzerland,CH,AAA,7.0,0.00%,+3.55%,0.12%,22 Dec
+Sweden,SE,AAA,9.73,+0.41%,+37.04%,0.16%,23 Dec
 Denmark,DK,AAA,9.9,-1.69%,+22.68%,0.17%,22 Dec
-Netherlands,NL,AAA,13.03,-3.41%,+66.62%,0.22%,21 Dec
-Germany,DE,AAA,13.08,+5.06%,+61.48%,0.22%,19 Dec
-Finland,FI,AA+,15.41,+1.65%,+35.41%,0.26%,21 Dec
-Australia,AU,AAA,16.44,+0.37%,+16.93%,0.27%,22 Dec
-Ireland,IE,AA+,16.87,-1.46%,+18.47%,0.28%,21 Dec
-Austria,AT,AA+,18.12,-0.93%,+66.09%,0.30%,22 Dec
-South Korea,KR,AA,22.57,+2.45%,+2.97%,0.38%,21 Dec
-Portugal,PT,A+,22.92,-6.07%,+58.07%,0.38%,20 Dec
-United Kingdom,GB,AA,24.0,-5.40%,+30.51%,0.40%,21 Dec
-Spain,ES,A+,27.26,-8.00%,+71.77%,0.45%,21 Dec
-Japan,JP,A+,30.11,+5.02%,+11.31%,0.50%,22 Dec
+Germany,DE,AAA,13.01,+0.77%,+61.21%,0.22%,22 Dec
+Netherlands,NL,AAA,13.11,-2.82%,+70.48%,0.22%,23 Dec
+Finland,FI,AA+,15.42,+1.72%,+35.74%,0.26%,22 Dec
+Australia,AU,AAA,16.17,-1.28%,+15.01%,0.27%,22 Dec
+Ireland,IE,AA+,16.8,-1.87%,+17.32%,0.28%,22 Dec
+Austria,AT,AA+,18.12,-0.93%,+68.25%,0.30%,23 Dec
+South Korea,KR,AA,22.39,+1.63%,+1.22%,0.37%,22 Dec
+Portugal,PT,A+,22.85,-7.56%,+56.94%,0.38%,22 Dec
+United Kingdom,GB,AA,24.1,-5.01%,+31.05%,0.40%,22 Dec
+Spain,ES,A+,27.35,-7.69%,+72.34%,0.46%,22 Dec
+Japan,JP,A+,30.11,+5.02%,+10.13%,0.50%,23 Dec
 United States,US,AA+,31.53,-10.68%,-17.50%,0.53%,22 Dec
-China,CN,A+,34.44,+0.26%,-10.01%,0.57%,22 Dec
-Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,21 Dec
-Belgium,BE,AA-,47.12,+2.04%,+171.74%,0.79%,22 Dec
-Greece,GR,BBB,49.15,-2.50%,+76.10%,0.82%,21 Dec
+China,CN,A+,34.44,+0.26%,-9.96%,0.57%,23 Dec
+Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,22 Dec
+Belgium,BE,AA-,47.12,+2.04%,+170.80%,0.79%,23 Dec
+Greece,GR,BBB,48.37,-4.05%,+75.13%,0.81%,22 Dec
 Italy,IT,BBB+,58.12,-8.08%,+106.39%,0.97%,22 Dec
-Israel,IL,A,60.57,+0.83%,+14.43%,1.01%,21 Dec
-France,FR,A+,77.81,-13.76%,+183.05%,1.30%,21 Dec
-India,IN,BBB,87.67,0.00%,0.00%,1.46%,21 Dec
+Israel,IL,A,60.4,+0.55%,+13.09%,1.01%,22 Dec
+France,FR,A+,78.08,-13.47%,+183.93%,1.30%,22 Dec
+India,IN,BBB,87.67,0.00%,0.00%,1.46%,22 Dec
 Mexico,MX,BBB,98.33,-0.52%,+17.69%,1.64%,22 Dec
-Indonesia,ID,BBB,107.56,+4.35%,+24.38%,1.79%,21 Dec
-South Africa,ZA,BB,141.31,+5.06%,+13.31%,2.36%,21 Dec
-Brazil,BR,BB,142.29,-18.86%,+14.08%,2.37%,21 Dec
+Indonesia,ID,BBB,107.56,+4.35%,+19.03%,1.79%,23 Dec
+South Africa,ZA,BB,139.81,+3.94%,+12.24%,2.33%,22 Dec
+Brazil,BR,BB,141.63,-19.23%,+13.55%,2.36%,22 Dec
 Turkey,TR,BB-,283.34,+15.88%,+29.44%,4.72%,22 Dec
 Egypt,EG,B,342.23,-2.18%,+23.06%,5.70%,22 Dec
 Russia,RU,NR,13775.17,0.00%,0.00%,100.00%,22 Dec
