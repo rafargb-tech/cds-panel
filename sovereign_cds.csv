@@ -1,31 +1,31 @@
 country,iso,rating,cds5y,var1m,var6m,pd,date
-Switzerland,CH,AAA,7.0,0.00%,+3.55%,0.12%,30 Dec
-Sweden,SE,AAA,9.23,-1.81%,+23.40%,0.15%,30 Dec
+Switzerland,CH,AAA,7.0,+0.14%,+3.70%,0.12%,31 Dec
+Sweden,SE,AAA,9.58,+1.91%,+31.41%,0.16%,31 Dec
 Denmark,DK,AAA,9.88,-1.10%,+28.31%,0.16%,30 Dec
-Netherlands,NL,AAA,12.65,-3.51%,+61.76%,0.21%,31 Dec
 Germany,DE,AAA,12.77,+0.71%,+79.86%,0.21%,29 Dec
+Netherlands,NL,AAA,12.91,-1.53%,+65.09%,0.22%,1 Jan
 Finland,FI,AA+,15.42,+1.72%,+36.46%,0.26%,30 Dec
-Australia,AU,AAA,16.14,-1.59%,+14.88%,0.27%,30 Dec
+Australia,AU,AAA,16.16,-1.58%,+15.10%,0.27%,31 Dec
 Ireland,IE,AA+,16.89,-1.29%,+19.45%,0.28%,30 Dec
 Austria,AT,AA+,18.12,-0.93%,+64.73%,0.30%,30 Dec
 South Korea,KR,AA,22.03,-2.22%,-3.59%,0.37%,30 Dec
 Portugal,PT,A+,22.86,-5.65%,+59.86%,0.38%,30 Dec
-United Kingdom,GB,AA,24.1,-5.90%,+34.79%,0.40%,30 Dec
-Spain,ES,A+,26.85,-7.80%,+77.58%,0.45%,30 Dec
+United Kingdom,GB,AA,23.61,-2.84%,+32.49%,0.39%,31 Dec
+Spain,ES,A+,26.62,-5.97%,+76.88%,0.44%,31 Dec
 Japan,JP,A+,30.11,+5.02%,+10.13%,0.50%,23 Dec
 United States,US,AA+,31.52,-8.80%,-17.51%,0.53%,30 Dec
 China,CN,A+,33.09,-3.39%,-11.29%,0.55%,29 Dec
-Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,30 Dec
+Canada,CA,AAA,39.6,0.00%,0.00%,0.66%,31 Dec
 Belgium,BE,AA-,47.0,+1.10%,+170.74%,0.78%,30 Dec
-Greece,GR,BBB,48.39,-2.48%,+70.63%,0.81%,30 Dec
+Greece,GR,BBB,48.41,-0.98%,+69.32%,0.81%,31 Dec
 Italy,IT,BBB+,57.62,-7.60%,+102.89%,0.96%,28 Dec
-Israel,IL,A,60.57,-4.96%,+10.29%,1.01%,29 Dec
-France,FR,A+,75.08,-11.47%,+165.77%,1.25%,30 Dec
-India,IN,BBB,87.67,0.00%,0.00%,1.46%,30 Dec
-Mexico,MX,BBB,98.34,-2.95%,+13.20%,1.64%,30 Dec
-Indonesia,ID,BBB,103.16,-1.71%,+15.26%,1.72%,31 Dec
+Israel,IL,A,60.56,-1.77%,+9.97%,1.01%,31 Dec
+France,FR,A+,74.07,-10.53%,+159.89%,1.23%,31 Dec
+India,IN,BBB,87.67,0.00%,0.00%,1.46%,31 Dec
+Mexico,MX,BBB,98.84,+3.12%,+15.55%,1.65%,31 Dec
+Indonesia,ID,BBB,103.16,-1.71%,+15.26%,1.72%,1 Jan
 South Africa,ZA,BB,140.48,-1.96%,+12.94%,2.34%,30 Dec
-Brazil,BR,BB,141.49,-12.85%,+11.81%,2.36%,30 Dec
-Turkey,TR,BB-,277.9,+1.29%,+26.26%,4.63%,30 Dec
+Brazil,BR,BB,140.82,+3.67%,+12.45%,2.35%,31 Dec
+Turkey,TR,BB-,278.45,+4.67%,+26.78%,4.64%,31 Dec
 Egypt,EG,B,342.28,-1.77%,+22.43%,5.70%,30 Dec
-Russia,RU,NR,13775.17,0.00%,0.00%,100.00%,30 Dec
+Russia,RU,NR,13775.17,0.00%,0.00%,100.00%,31 Dec
